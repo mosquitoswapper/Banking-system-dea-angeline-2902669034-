@@ -1,5 +1,4 @@
 import java.util.ArrayList;
-
 public class Bank {
 
     private ArrayList<Customer> customers;
@@ -99,4 +98,5 @@ public class Bank {
         if (c == null) return null;
         return c.getAccount();
     }
+
 }
