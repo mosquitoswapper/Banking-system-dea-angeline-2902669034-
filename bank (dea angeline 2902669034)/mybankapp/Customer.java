@@ -2,6 +2,7 @@ public class Customer {
 
     private static int nextId = 1;
 
+
     private int customerId;
     private String firstName;
     private String lastName;
@@ -44,4 +45,5 @@ public class Customer {
             System.out.println(", No account");
         }
     }
+
 }
